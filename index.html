@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shastri Shree Jainilbhai Purohit</title>
+<meta name="description" content="Karmkand, Poojapath, Yagna, Satvik Tantra Dipdan and Jyotish by Shastri Shree Jainilbhai Purohit, Tarapur. In English, Hindi and Gujarati.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@500;700&family=Noto+Serif+Devanagari:wght@500;700&family=Noto+Serif+Gujarati:wght@500;700&family=Noto+Sans:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Sans+Gujarati:wght@400;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="ban"><img src="images/rang-avadhut.jpg" alt="Rang Avadhut" width="88" height="88"><p><span data-n="b1"></span> <i>·</i> <span data-n="b2"></span></p><img src="images/maa-bala-tripura-sundari.jpg" alt="Maa Bala Tripura Sundari" width="88" height="88"></div>
+<header>
+<b data-name></b>
+<nav aria-label="Main"><a id="n-home" href="#home" data-n="home"></a><a id="n-about" href="#about" data-n="about"></a><a id="n-contact" href="#contact" data-n="contact"></a></nav>
+<div class="lang" role="group" aria-label="Language"><button data-l="en" aria-pressed="true">EN</button><button data-l="hi" aria-pressed="false">हिं</button><button data-l="gu" aria-pressed="false">ગુ</button></div>
+</header>
+<main><div class="view on" id="v-home"></div><div class="view" id="v-about"></div><div class="view" id="v-contact"></div></main>
+<footer>© <span data-name></span></footer>
+<template id="t-home"><style>
+:host{--bg:#f8f6f0;--ink:#191970;--soft:#46497f;--line:#d9d4c4;--red:#f8f6f0;--gold:#f0a91c;--on-red:#191970;
+box-sizing:border-box;color-scheme:light}
+*{box-sizing:border-box}
+:host{display:block;margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.7 "Noto Sans","Noto Sans Devanagari","Noto Sans Gujarati",system-ui,sans-serif}
+h1,h2,h3{font-family:"Noto Serif","Noto Serif Devanagari","Noto Serif Gujarati",Georgia,serif;line-height:1.25;margin:0}
+header{position:sticky;top:0;z-index:5;background:var(--red);color:var(--on-red);border-bottom:2px solid var(--gold);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 20px}
+header b{font-family:"Noto Serif","Noto Serif Devanagari","Noto Serif Gujarati",serif;font-size:1.05rem}
+.lang{display:flex;gap:4px}
+.lang button{font:inherit;font-size:.9rem;color:var(--on-red);background:none;border:1px solid var(--ink);border-radius:6px;padding:3px 10px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--gold);color:var(--ink);border-color:var(--gold);font-weight:600}
+button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.hero{background:var(--red);color:var(--on-red);position:relative;overflow:hidden;padding:72px 20px 84px}
+.hero::before{content:"ॐ";position:absolute;right:-.05em;bottom:-.28em;font:700 clamp(280px,48vw,520px)/1 "Noto Serif Devanagari",serif;color:var(--gold);opacity:.3;pointer-events:none}
+.wrap{max-width:880px;margin:0 auto;position:relative}
+.hero h1{font-size:clamp(2.3rem,7vw,4.2rem);max-width:12em}
+.hnum{display:inline-block;margin-top:22px;font:700 clamp(1.8rem,5vw,2.6rem)/1.1 "Noto Serif",serif;color:var(--ink);text-decoration:none;letter-spacing:.02em}
+.hero p{max-width:34em;font-size:1.15rem;margin:18px 0 0}
+.tag{color:var(--ink);font-weight:600;margin:0 0 14px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-block;text-decoration:none;font-weight:600;padding:12px 22px;border-radius:8px;border:2px solid var(--gold);color:var(--on-red)}
+.btn.main{background:var(--gold);color:var(--ink)}
+section{padding:64px 20px}
+section>.wrap>h2{font-size:1.9rem;margin-bottom:28px}
+.svc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:8px 32px;padding:26px 0;border-top:2px solid var(--gold)}
+.svc h3{font-size:1.45rem;color:var(--ink)}
+.svc p{margin:0 0 12px;color:var(--soft)}
+.svc ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 22px}
+.svc li::before{content:"◆";color:var(--gold);font-size:.7em;margin-right:8px;vertical-align:.15em}
+.contact{background:var(--red);color:var(--on-red);text-align:center;border-top:2px solid var(--gold)}
+.contact h2{font-size:2rem}
+.contact p{margin:12px auto 0;max-width:30em}
+.num{display:block;margin:26px 0 8px;font:700 clamp(2rem,8vw,3.4rem)/1.1 "Noto Serif",serif;color:var(--ink);text-decoration:none;letter-spacing:.02em}
+.contact .btns{justify-content:center}
+footer{padding:20px;text-align:center;color:var(--soft);font-size:.9rem}
+.fab{display:none}
+@media(max-width:640px){
+.svc{grid-template-columns:1fr}
+.hero{padding:52px 20px 64px}
+header b{font-size:.95rem}
+.fab{display:block;position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));background:var(--gold);color:var(--ink);font-weight:600;text-decoration:none;padding:12px 20px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+
+<main>
+<div class="hero">
+<div class="wrap">
+<div>
+<p class="tag" data-k="tag"></p>
+<h1 data-k="name"></h1>
+<p data-k="lead"></p>
+</div>
+</div>
+</div>
+
+<section id="services">
+<div class="wrap">
+<h2 data-k="svc"></h2>
+<div class="svc"><h3 data-k="s1t"></h3><div><p data-k="s1d"></p><ul data-list="s1i"></ul></div></div>
+<div class="svc"><h3 data-k="s2t"></h3><div><p data-k="s2d"></p><ul data-list="s2i"></ul></div></div>
+<div class="svc"><h3 data-k="s3t"></h3><div><p data-k="s3d"></p><ul data-list="s3i"></ul></div></div>
+<div class="svc"><h3 data-k="s4t"></h3><div><p data-k="s4d"></p><ul data-list="s4i"></ul></div></div>
+<div class="svc"><h3 data-k="jt"></h3><div><p data-k="jd"></p><ul data-list="ji"></ul></div></div>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="wrap">
+<h2 data-k="ct"></h2>
+<p data-k="cd"></p>
+<div class="btns"><a class="btn main" href="#contact" data-k="gc"></a></div>
+</div>
+</section>
+</main>
+
+
+
+
+</template>
+<template id="t-about"><style>
+:host{--bg:#f8f6f0;--ink:#191970;--soft:#46497f;--gold:#f0a91c;box-sizing:border-box;color-scheme:light}
+*{box-sizing:border-box}
+:host{display:block;margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.75 "Noto Sans","Noto Sans Devanagari","Noto Sans Gujarati",system-ui,sans-serif}
+h1,h2,h3{font-family:"Noto Serif","Noto Serif Devanagari","Noto Serif Gujarati",Georgia,serif;line-height:1.3;margin:0}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--gold);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 20px}
+header b{font-family:"Noto Serif","Noto Serif Devanagari","Noto Serif Gujarati",serif;font-size:1.05rem}
+.right{display:flex;align-items:center;gap:14px}
+.home{color:var(--ink);font-weight:600;text-decoration:none;border-bottom:2px solid var(--gold)}
+.lang{display:flex;gap:4px}
+.lang button{font:inherit;font-size:.9rem;color:var(--ink);background:none;border:1px solid var(--ink);border-radius:6px;padding:3px 10px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--gold);font-weight:600}
+button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.intro{position:relative;overflow:hidden;padding:64px 20px 72px}
+.intro::before{content:"ॐ";position:absolute;right:-.05em;bottom:-.28em;font:700 clamp(280px,48vw,520px)/1 "Noto Serif Devanagari",serif;color:var(--gold);opacity:.3;pointer-events:none}
+.wrap{max-width:880px;margin:0 auto;position:relative}
+.intro .wrap{display:grid;grid-template-columns:300px minmax(0,1fr);gap:40px;align-items:start}
+.pic{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border:4px solid var(--gold);border-radius:999px 999px 14px 14px}
+.tag{font-weight:600;margin:0 0 8px}
+h1{font-size:clamp(2rem,6vw,3.2rem)}
+.nm{font-size:1.35rem;margin:14px 0 2px}
+.role{margin:0 0 18px;color:var(--soft);font-weight:600}
+.intro p.t{margin:0 0 14px}
+section.pr{padding:56px 20px}
+.pr h2,.ct h2{font-size:1.9rem;margin-bottom:24px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:6px 32px;padding:22px 0;border-top:2px solid var(--gold)}
+.row h3{font-size:1.3rem}
+.row p{margin:0;color:var(--soft)}
+.ct{padding:56px 20px;text-align:center;border-top:2px solid var(--gold)}
+.lab{font-weight:600;color:var(--soft);margin:18px 0 0}
+.num{display:block;font:700 clamp(2rem,8vw,3.2rem)/1.2 "Noto Serif",serif;color:var(--ink);text-decoration:none}
+.btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:24px}
+.btn{display:inline-block;text-decoration:none;font-weight:600;padding:12px 22px;border-radius:8px;border:2px solid var(--gold);color:var(--ink)}
+.btn.main{background:var(--gold)}
+footer{padding:20px;text-align:center;color:var(--soft);font-size:.9rem}
+@media(max-width:640px){
+.intro .wrap,.row{grid-template-columns:1fr}
+.intro{padding:44px 20px 56px}
+.pic{width:min(240px,70%);margin:0 auto}
+header b{font-size:.9rem}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<main>
+<section class="intro">
+<div class="wrap">
+<img class="pic" src="images/jainilbhai-purohit.jpg" alt="Shastri Shree Jainilbhai Purohit" width="480" height="640">
+<div>
+<p class="tag" data-k="tag"></p>
+<h1 data-k="title"></h1>
+<h2 class="nm" data-k="name"></h2>
+<p class="role" data-k="role"></p>
+<p class="t" data-k="p1"></p>
+<p class="t" data-k="p2"></p>
+<p class="t" data-k="p3"></p>
+</div>
+</div>
+</section>
+<section class="pr">
+<div class="wrap">
+<h2 data-k="pr"></h2>
+<div class="row"><h3 data-k="v1t"></h3><p data-k="v1d"></p></div>
+<div class="row"><h3 data-k="v2t"></h3><p data-k="v2d"></p></div>
+<div class="row"><h3 data-k="v3t"></h3><p data-k="v3d"></p></div>
+</div>
+</section>
+<section class="ct">
+<div class="wrap">
+<h2 data-k="ct"></h2>
+<p class="lab" data-k="al"></p>
+<div data-k="addr"></div>
+<div class="btns"><a class="btn main" href="#contact" data-k="gc"></a></div>
+</div>
+</section>
+</main>
+
+</template>
+<template id="t-contact"><style>
+:host{--bg:#f8f6f0;--ink:#191970;--soft:#46497f;--gold:#f0a91c;box-sizing:border-box;color-scheme:light}
+*{box-sizing:border-box}
+:host{display:block;margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.7 "Noto Sans","Noto Sans Devanagari","Noto Sans Gujarati",system-ui,sans-serif}
+h1,h2,h3{font-family:"Noto Serif","Noto Serif Devanagari","Noto Serif Gujarati",Georgia,serif;line-height:1.3;margin:0}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--gold);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 12px;padding:10px 20px}
+header b{font-family:"Noto Serif","Noto Serif Devanagari","Noto Serif Gujarati",serif;font-size:1.05rem}
+.right{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.nav{color:var(--ink);font-weight:600;text-decoration:none;border-bottom:2px solid var(--gold)}
+.lang{display:flex;gap:4px}
+.lang button{font:inherit;font-size:.9rem;color:var(--ink);background:none;border:1px solid var(--ink);border-radius:6px;padding:3px 10px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--gold);font-weight:600}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.top{position:relative;overflow:hidden;padding:56px 20px 8px}
+.top::before{content:"ॐ";position:absolute;right:-.05em;top:-.2em;font:700 clamp(240px,40vw,420px)/1 "Noto Serif Devanagari",serif;color:var(--gold);opacity:.3;pointer-events:none}
+.wrap{max-width:880px;margin:0 auto;position:relative}
+.tag{font-weight:600;margin:0 0 8px}
+h1{font-size:clamp(2rem,6vw,3.2rem)}
+.lead{max-width:36em;margin:14px 0 0;color:var(--soft)}
+.main{padding:40px 20px 64px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:48px;align-items:start}
+h2{font-size:1.5rem;margin-bottom:14px}
+.lab{font-weight:600;color:var(--soft);margin:18px 0 0}
+.num{display:block;font:700 clamp(1.8rem,6vw,2.4rem)/1.2 "Noto Serif",serif;color:var(--ink);text-decoration:none}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.btn{display:inline-block;text-decoration:none;font:600 1rem inherit;font-family:inherit;padding:12px 22px;border-radius:8px;border:2px solid var(--gold);color:var(--ink);background:none;cursor:pointer}
+.btn.fill{background:var(--gold)}
+form{border-top:2px solid var(--gold);padding-top:22px}
+label{display:block;font-weight:600;margin:0 0 4px}
+.f{margin-bottom:16px}
+input,select,textarea{width:100%;font:inherit;color:var(--ink);background:#fffefb;border:1px solid var(--soft);border-radius:8px;padding:10px 12px}
+textarea{min-height:110px;resize:vertical}
+.note{color:var(--soft);font-size:.92rem;margin:14px 0 0}
+#st{margin-top:12px;font-weight:600;min-height:1.7em}
+#st a{color:var(--ink)}
+footer{padding:20px;text-align:center;color:var(--soft);font-size:.9rem}
+@media(max-width:700px){.grid{grid-template-columns:1fr;gap:36px}.top{padding-top:40px}header b{font-size:.9rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<main>
+<section class="top"><div class="wrap">
+<p class="tag" data-k="tag"></p>
+<h1 data-k="title"></h1>
+<p class="lead" data-k="intro"></p>
+</div></section>
+<section class="main"><div class="wrap grid">
+<div>
+<h2 data-k="direct"></h2>
+<p class="lab" data-k="al"></p>
+<div data-k="addr"></div>
+<p class="lab" data-k="cl"></p>
+<a class="num" href="tel:+919558625675">9558625675</a>
+<div class="btns">
+<a class="btn fill" href="tel:+919558625675" data-k="call"></a>
+<a class="btn" href="https://wa.me/919558625675" target="_blank" rel="noopener">WhatsApp</a>
+</div>
+</div>
+<form id="f" novalidate>
+<h2 data-k="fh"></h2>
+<div class="f"><label for="n" data-k="fn"></label><input id="n" autocomplete="name"></div>
+<div class="f"><label for="p" data-k="fp"></label><input id="p" type="tel" autocomplete="tel" inputmode="tel"></div>
+<div class="f"><label for="s" data-k="fs"></label><select id="s"></select></div>
+<div class="f"><label for="d" data-k="fd"></label><input id="d" type="date"></div>
+<div class="f"><label for="l" data-k="fl"></label><input id="l"></div>
+<div class="f"><label for="m" data-k="fm"></label><textarea id="m"></textarea></div>
+<button class="btn fill" type="submit" data-k="send"></button>
+<div id="st" role="status" aria-live="polite"></div>
+<p class="note" data-k="note"></p>
+</form>
+</div></section>
+</main>
+
+</template>
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+:root{--bg:#f8f6f0;--ink:#191970;--soft:#46497f;--gold:#f0a91c;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+html{scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.7 "Noto Sans","Noto Sans Devanagari","Noto Sans Gujarati",system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:19;background:var(--bg)}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:2px solid var(--gold);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;padding:10px 20px}
+header b{font-family:"Noto Serif","Noto Serif Devanagari","Noto Serif Gujarati",serif;font-size:1.05rem}
+nav{display:flex;gap:6px;flex-wrap:wrap}
+nav a{padding:5px 14px;border-radius:8px;color:var(--ink);font-weight:600;text-decoration:none;border:1px solid transparent}
+nav a:hover{border-color:var(--gold)}
+nav a[aria-current=page]{background:var(--gold)}
+.lang{display:flex;gap:4px}
+.lang button{font:inherit;font-size:.9rem;color:var(--ink);background:none;border:1px solid var(--ink);border-radius:6px;padding:3px 10px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--gold);font-weight:600}
+button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.ban{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 20px;background:var(--bg)}
+.ban img{width:88px;height:88px;object-fit:cover;border:2px solid var(--gold);border-radius:12px;flex:none}
+.ban p{margin:0;text-align:center;font:700 clamp(1rem,2.6vw,1.7rem)/1.4 "Noto Serif","Noto Serif Devanagari","Noto Serif Gujarati",Georgia,serif;color:var(--ink)}
+.ban span{display:inline-block}
+.ban i{font-style:normal;color:var(--gold);margin:0 .3em}
+@media(max-width:700px){.ban{padding:8px 12px}.ban img{width:56px;height:56px}}
+.view{display:none}
+.view.on{display:block}
+footer{padding:20px;text-align:center;color:var(--soft);font-size:.9rem;border-top:2px solid var(--gold)}
+@media(max-width:700px){header b{font-size:.9rem;width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
